@@ -1,0 +1,58 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\jaybert.bajenting\\source\\repos\\Console Boy\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{306F2BAF-4641-42D5-BCA7-3AB4CDF80265}|Console Boy\\Console Boy.csproj|c:\\users\\jaybert.bajenting\\source\\repos\\console boy\\console boy\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{306F2BAF-4641-42D5-BCA7-3AB4CDF80265}|Console Boy\\Console Boy.csproj|solutionrelative:console boy\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{306F2BAF-4641-42D5-BCA7-3AB4CDF80265}|Console Boy\\Console Boy.csproj|c:\\users\\jaybert.bajenting\\source\\repos\\console boy\\console boy\\person.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{306F2BAF-4641-42D5-BCA7-3AB4CDF80265}|Console Boy\\Console Boy.csproj|solutionrelative:console boy\\person.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Person.cs",
+              "DocumentMoniker": "C:\\Users\\jaybert.bajenting\\source\\repos\\Console Boy\\Console Boy\\Person.cs",
+              "RelativeDocumentMoniker": "Console Boy\\Person.cs",
+              "ToolTip": "C:\\Users\\jaybert.bajenting\\source\\repos\\Console Boy\\Console Boy\\Person.cs",
+              "RelativeToolTip": "Console Boy\\Person.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-11T08:12:45.4Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\jaybert.bajenting\\source\\repos\\Console Boy\\Console Boy\\Program.cs",
+              "RelativeDocumentMoniker": "Console Boy\\Program.cs",
+              "ToolTip": "C:\\Users\\jaybert.bajenting\\source\\repos\\Console Boy\\Console Boy\\Program.cs",
+              "RelativeToolTip": "Console Boy\\Program.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAmwB4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-11T08:11:48.871Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
